@@ -1,5 +1,7 @@
 [Vala](https://wiki.gnome.org/Projects/Vala) is a programming language very similar to C#, using the GObject system and compiles to C. This means you can have a lot of performance and access to native libs with a very familiar syntax.
 
+This extension helps you to use the great editor VS Code with this wonderful language.
+
 ## Install
 
 In the VS Code, open your command palete and type `ext install vala`
