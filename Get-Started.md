@@ -1,6 +1,4 @@
-Welcome to the Vala Code wiki.
-
-I try to explain [Vala](https://wiki.gnome.org/Projects/Vala) is a programming language very similar to C#, using the GObject system and compiles to C. This means you can have a lot of performance and access to native libs with a very familiar syntax.
+[Vala](https://wiki.gnome.org/Projects/Vala) is a programming language very similar to C#, using the GObject system and compiles to C. This means you can have a lot of performance and access to native libs with a very familiar syntax.
 
 ## Install
 
