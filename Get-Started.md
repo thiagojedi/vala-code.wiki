@@ -4,7 +4,7 @@ This extension helps you to use the great editor VS Code with this wonderful lan
 
 ## Install
 
-In the VS Code, open your command palete and type `ext install vala`
+In the VS Code, open your command palette and type `ext install vala`
 
 That simple.
 
@@ -12,30 +12,41 @@ That simple.
 
 You can debug you Vala code with GDB debuger (or one of its front-ends) if you pass the correct flag to the compiler. Here's a sample `task.json` file to help you get started. Adapt it for your needs.
 
-
+```js
     {
-        "version": "0.1.0",
+        "version": "2.0.0",
         "command": "valac",
-        "isShellCommand": true,	
-        "args": ["hello.vala"],
+        "args": [
+            // Pass your files here
+            "./src/gtk-hello.vala", 
+            // And your dependencies
+            "--pkg=gtk+-3.0"
+        ],
+        "suppressTaskName": true,
+        "problemMatcher": [
+            "$valac"
+        ],
         "tasks": [
-                {
-                        // Passes debug info to the compiler
-                        "taskName": "Compile w/ Debug",
-                        "args": ["-g"],
-                        "suppressTaskName": true,
-                        "isBuildCommand": true
-                }, 
-                {
-                        // Useful if you want to go deeper on your errors
-                        "taskName": "Compile w/ Debug and C files",
-                        "args": ["-g","--save-temps"],
-                        "suppressTaskName": true
-                }, 
-                {
-                        // No debugging info
-                        "taskName": "Compile Release",
-                        "suppressTaskName": true
+            {
+                "taskName": "Compile w/ Debug",
+                "args": [
+                    "-g"
+                ],
+                "group": {
+                    "kind": "build",
+                    "isDefault": true
                 }
+            },
+            {
+                "taskName": "Compile w/ Debug and C files",
+                "args": [
+                    "-g",
+                    "--save-temps"
+                ]
+            },
+            {
+                "taskName": "Compile Release"
+            }
         ]
     }
+```
