@@ -10,7 +10,7 @@ That simple.
 
 ## Debug
 
-You can debug you Vala code with GDB debuger (or one of its front-ends) if you pass the correct flag to the compiler. Here's a sample `task.json` file to help you get started. Adapt it for your needs.
+You can debug you Vala code with GDB debugger (or one of its front-ends, like [Native Debug Extension](https://marketplace.visualstudio.com/items?itemName=webfreak.debug)) if you pass the correct flag to the compiler. Here's a sample `task.json` file to help you get started. Adapt it for your needs.
 
 ```js
     {
@@ -18,7 +18,7 @@ You can debug you Vala code with GDB debuger (or one of its front-ends) if you p
         "command": "valac",
         "args": [
             // Pass your files here
-            "./src/gtk-hello.vala", 
+            "/full/path/to/gtk-hello.vala", 
             // And your dependencies
             "--pkg=gtk+-3.0"
         ],
